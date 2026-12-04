@@ -4,4 +4,4 @@
 
 vim.o.guifont = "SauceCodePro Nerd Font:h11"
 vim.wo.relativenumber = false
-vim.g.root_spec = { "lsp", { "mix.exs", ".git", "lua" }, "cwd" }
+vim.g.root_spec = { { "mix.exs", ".git", "lua" }, "lsp", "cwd" }
